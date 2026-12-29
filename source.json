@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Slaughter chicken by state",
+  "hosts": [
+    "apisidra.ibge.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_slaughter_chicken_by_state",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_SLAUGHTER_CHICKEN_BY_STATE.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
